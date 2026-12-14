@@ -129,7 +129,7 @@ resource "aws_route_table_association" "private-rt-1-as" {
 
 ############### EKS CLUSTER ROLE ###################
 resource "aws_iam_role" "cluster" {
-  name = "eks-cluster-example"
+  name = eks-cluster-role
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
@@ -173,7 +173,7 @@ resource "aws_eks_cluster" "example" {
 
 ############### EKS NODE ROLE ###################
 resource "aws_iam_role" "node" {
-  name = "eks-cluster-example"
+  name = "eks-node-role"
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
