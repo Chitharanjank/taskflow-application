@@ -61,25 +61,6 @@ resource "aws_subnet" "private-subnet-2" {
   }
 }
 
-resource "aws_subnet" "private-subnet-3" {
-  vpc_id     = aws_vpc.custom-vpc.id
-  cidr_block = "10.0.5.0/24"
-  availability_zone = "us-east-1a"
-
-  tags = {
-    Name = "private-subenet-3"
-  }
-}
-
-resource "aws_subnet" "private-subnet-4" {
-  vpc_id     = aws_vpc.custom-vpc.id
-  cidr_block = "10.0.6.0/24"
-  availability_zone = "us-east-1b"
-
-  tags = {
-    Name = "private-subenet-4"
-  }
-}
 
 
 ################ Public Routetable ####################
@@ -145,25 +126,47 @@ resource "aws_route_table_association" "private-rt-1-as" {
   route_table_id = aws_route_table.custom-private-rt-1.id
 }
 
-resource "aws_route_table" "custom-private-rt-2" {
-  vpc_id = aws_vpc.custom-vpc.id
-  
-  route {
-    cidr_block = "0.0.0.0/0"
-    gateway_id = aws_nat_gateway.custom-nat.id
-  }
 
-  tags = {
-    Name = "Private-RT-2"
-  }
+############### EKS CLUSTER ROLE ###################
+resource "aws_iam_role" "cluster" {
+  name = "eks-cluster-example"
+  assume_role_policy = jsonencode({
+    Version = "2012-10-17"
+    Statement = [
+      {
+        Action = [
+          "sts:AssumeRole",
+          "sts:TagSession"
+        ]
+        Effect = "Allow"
+        Principal = {
+          Service = "eks.amazonaws.com"
+        }
+      },
+    ]
+  })
 }
 
-resource "aws_route_table_association" "private-rt-2-as" {
-  for_each = {
-    private-subnet3 = aws_subnet.private-subnet-3.id,
-    private-subnet4 = aws_subnet.private-subnet-4.id,
+resource "aws_iam_role_policy_attachment" "cluster_AmazonEKSClusterPolicy" {
+  policy_arn = "arn:aws:iam::aws:policy/AmazonEKSClusterPolicy"
+  role       = aws_iam_role.cluster.name
+}
+
+###################### EKS CLUSTER #######################
+resource "aws_eks_cluster" "example" {
+  name = "example"
+
+  access_config {
+    authentication_mode = "API"
   }
 
-  subnet_id      = each.value
-  route_table_id = aws_route_table.custom-private-rt-2.id
+  role_arn = aws_iam_role.cluster.arn
+  version  = "1.35"
+
+  vpc_config {
+    subnet_ids = [
+      aws_subnet.private-subnet-1.id,
+      aws_subnet.private-subnet-2.id,
+    ]
+  }
 }
