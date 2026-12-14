@@ -154,14 +154,14 @@ resource "aws_iam_role_policy_attachment" "cluster_AmazonEKSClusterPolicy" {
 
 ###################### EKS CLUSTER #######################
 resource "aws_eks_cluster" "example" {
-  name = "example"
+  name = var.eks-cluster
 
   access_config {
     authentication_mode = "API"
   }
 
   role_arn = aws_iam_role.cluster.arn
-  version  = "1.35"
+  version  = var.eks-cluster-version
 
   vpc_config {
     subnet_ids = [
