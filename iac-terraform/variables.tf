@@ -10,8 +10,14 @@ variable "vpc-cidr" {
   description = "vpc cidr"
 }
 
-variable "s3-bucket" {
-  default = "aws-3-tier-project-bucket-1"
+variable "eks-cluster" {
+  default = "task-flow-app-eks-cluster"
   type = string
-  description = "s3 bucket name"
+  description = "cluster-name"
+}
+
+variable "eks-cluster-version" {
+  default = 1.35
+  type = number
+  description = "clusterversion"
 }
