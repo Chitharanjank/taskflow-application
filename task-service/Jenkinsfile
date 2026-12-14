@@ -25,6 +25,7 @@ pipeline {
             steps {
                 sh '''
                 cd task-service
+                JAVA_HOME=$JAVA_HOME
                 mvn clean package
                 '''
             }
