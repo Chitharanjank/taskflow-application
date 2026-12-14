@@ -25,25 +25,6 @@ pipeline {
             steps {
                 sh '''
                 cd task-service
-                export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
-                export PATH="$JAVA_HOME/bin:$PATH"
-    
-                echo "========== JAVA DEBUG =========="
-                echo "JAVA_HOME=$JAVA_HOME"
-                echo "PATH=$PATH"
-    
-                ls -l $JAVA_HOME/bin/java
-                ls -l $JAVA_HOME/bin/javac
-    
-                which java
-                which javac
-    
-                java -version
-                javac -version
-    
-                echo "========== MAVEN DEBUG =========="
-                which mvn
-                mvn -version
                 mvn clean package
                 '''
             }
