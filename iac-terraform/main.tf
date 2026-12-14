@@ -222,7 +222,7 @@ resource "aws_eks_node_group" "example" {
     aws_subnet.private-subnet-2.id
   ]
 
-  instance_types = ["t3.medium"]
+  instance_types = ["t3.small"]
 
   scaling_config {
     desired_size = 1
