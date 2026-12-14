@@ -7,6 +7,7 @@ pipeline {
     }
 
     environment {
+        sonarqube_token = credentials('SonarQube-Token')
         DOCKERHUB_CREDS = credentials('Dockerhubcredential')
         DOCKERHUB_REPO = "taskflow-app-task-service"
     }
@@ -16,7 +17,7 @@ pipeline {
             steps {
               sh '''
               cd task-service
-              docker run --rm   --network host   -e SONAR_HOST_URL="http://localhost:9000"   -e SONAR_TOKEN="sqa_2f59400b02a0f8b91b72ee13eaa351c37a2f8c9d" -e SONAR_USER_HOME="/tmp/sonar"  -v "$(pwd):/usr/src"   sonarsource/sonar-scanner-cli
+              docker run --rm   --network host   -e SONAR_HOST_URL="http://localhost:9000"   -e SONAR_TOKEN="$sonarqube_token" -e SONAR_USER_HOME="/tmp/sonar"  -v "$(pwd):/usr/src"   sonarsource/sonar-scanner-cli
               '''
             }
         }
