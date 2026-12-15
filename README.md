@@ -3,6 +3,7 @@
 TaskFlow is a small task management application with a browser UI, two Java/Spring Boot REST microservices, and two PostgreSQL databases.
 
 ## Architecture
+![Architecture](taskflow-app-architecture-1.svg)
 
 ![Architecture](architecture.svg)
 
