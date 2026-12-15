@@ -41,6 +41,14 @@ pipeline {
         }
     }
 
+    stage ("scan Image") {
+      steps {
+        sh """
+          trivy image ${env.DOCKERHUB_CREDS_USR}/${env.DOCKERHUB_REPO}:${env.GIT_COMMIT}
+        """
+      }
+    }
+    
     stage ('Push to DockerHub') {
        steps {
           sh """
