@@ -5,8 +5,6 @@ TaskFlow is a small task management application with a browser UI, two Java/Spri
 ## Architecture
 ![Architecture](taskflow-app-architecture-1.svg)
 
-![Architecture](architecture.svg)
-
 - **Frontend:** React + Vite, served by Nginx on port `3000`.
 - **Auth Service:** Java 21 + Spring Boot on port `8081`; registration, login, BCrypt password hashing, JWT generation.
 - **Task Service:** Java 21 + Spring Boot on port `8082`; authenticated task CRUD and per-user task ownership.
