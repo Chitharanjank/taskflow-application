@@ -35,7 +35,7 @@ function Auth({ onLogin }) {
       </div><span className="visual-footer">A little more clarity, every day.</span>
     </section>
     <section className="auth-panel"><div className="auth-inner"><div className="mobile-brand brand"><span className="brand-mark"><Activity size={20}/></span> taskflow</div>
-      <span className="eyebrow">{mode === 'login' ? 'WELCOME BACK' : 'GET STARTED'}</span><h2>{mode === 'login' ? 'Sign in to TaskFlow' : 'Create your account'}</h2><p className="muted">{mode === 'login' ? 'Enter your details to access your workspace.' : 'Create an account and start organizing your work.'}</p>
+      <span className="eyebrow">{mode === 'login' ? 'WELCOME BACK' : 'GET STARTED'}</span><h2>{mode === 'login' ? 'Sign in to TaskFlowww' : 'Create your account'}</h2><p className="muted">{mode === 'login' ? 'Enter your details to access your workspace.' : 'Create an account and start organizing your work.'}</p>
       <form onSubmit={submit} className="auth-form">
         {mode === 'register' && <label>Full name<input value={name} onChange={e => setName(e.target.value)} placeholder="Your name" required/></label>}
         <label>Email address<input type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="you@example.com" required/></label>
