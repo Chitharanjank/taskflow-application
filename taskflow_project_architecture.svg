@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 1095" width="680" height="1095" font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle" xmlns:c2pa="http://c2pa.org/manifest">
+<title>TaskFlow: Jenkins CI pipeline and GitOps delivery to Amazon EKS</title>
+<style>@media (prefers-reduced-motion:reduce){.dot{display:none}}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 1L8 5L2 9" fill="none" stroke="#6e7781" stroke-width="1.5"/></marker></defs>
+<rect width="680" height="1095" rx="12" fill="#ffffff"/>
+<rect x="40" y="165" width="600" height="255" rx="16" fill="#f7f6ff" stroke="#534ab7" stroke-width="1.5"/>
+<g transform="translate(420,175)" fill="none" stroke="#534ab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M10.325 4.317c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724 1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0 0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065" />
+  <path d="M10 9v6l5 -3l-5 -3" /></g>
+<text x="450" y="192" text-anchor="start" font-size="15" font-weight="700" fill="#3c3489">Jenkins CI pipeline</text>
+<rect x="250" y="570" width="390" height="505" rx="16" fill="none" stroke="#8c959f" stroke-dasharray="6 4"/>
+<g transform="translate(430,577)" fill="none" stroke="#24292f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 18.5a15.198 15.198 0 0 1 -7.37 1.44a14.62 14.62 0 0 1 -6.63 -2.94" />
+  <path d="M19.5 21c.907 -1.411 1.451 -3.323 1.5 -5c-1.197 -.773 -2.577 -.935 -4 -1" />
+  <path d="M3 11v-4.5a1.5 1.5 0 0 1 3 0v4.5" />
+  <path d="M3 9h3" />
+  <path d="M9 5l1.2 6l1.8 -4l1.8 4l1.2 -6" />
+  <path d="M18 10.25c0 .414 .336 .75 .75 .75h1.25a1 1 0 0 0 1 -1v-1a1 1 0 0 0 -1 -1h-1a1 1 0 0 1 -1 -1v-1a1 1 0 0 1 1 -1h1.25a.75 .75 0 0 1 .75 .75" /></g>
+<text x="462" y="594" text-anchor="start" font-size="14" font-weight="600" fill="#24292f">Amazon EKS</text>
+<path d="M200 72H278" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M340 114V140H140V213" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M220 257H258" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M420 257H458" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M540 299V313" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M460 357H422" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M260 357H222" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M140 399V458" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M340 399V458" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M140 544V578" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M340 544V568" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M200 622H248" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M200 742H230V662H278" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M400 662H458" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M520 704V722H390V738" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M520 722H550V738" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M390 824V848" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M550 824V848" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M200 862H248" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M490 1007H472" fill="none" stroke="#6e7781" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M350 1007H305V782H328" fill="none" stroke="#d9480f" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<path d="M305 837H628V782H612" fill="none" stroke="#d9480f" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<text x="300" y="1030" text-anchor="end" font-size="11" fill="#993c1d">scrape</text>
+<circle class="dot" r="7" fill="#e8590c" stroke="#fff" stroke-width="2"><animateMotion dur="12s" repeatCount="indefinite" path="M140 72H340V140H140V257H540V357H340V502V357H140V622H250"/></circle>
+<rect x="80" y="30" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(128,39)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M7 8l-4 4l4 4" />
+  <path d="M17 8l4 4l-4 4" />
+  <path d="M14 4l-4 16" /></g><text x="140" y="83" font-size="14" font-weight="600" fill="#24292f">Developer</text><text x="140" y="101" font-size="12" fill="#24292f">git push</text>
+<rect x="280" y="30" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(328,39)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></g><text x="340" y="83" font-size="14" font-weight="600" fill="#24292f">App repo</text><text x="340" y="101" font-size="12" fill="#24292f">Prod branch</text>
+<rect x="60" y="215" width="160" height="84" rx="10" fill="#faece7" stroke="#993c1d"/><g transform="translate(128,224)" fill="none" stroke="#993c1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+  <path d="M21 21l-6 -6" />
+  <path d="M8 8l-2 2l2 2" />
+  <path d="M12 8l2 2l-2 2" /></g><text x="140" y="268" font-size="14" font-weight="600" fill="#712b13">1. SonarQube</text><text x="140" y="286" font-size="12" fill="#712b13">Java code check</text>
+<rect x="260" y="215" width="160" height="84" rx="10" fill="#eeedfe" stroke="#534ab7"/><g transform="translate(328,224)" fill="none" stroke="#534ab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M11.414 10l-7.383 7.418a2.091 2.091 0 0 0 0 2.967a2.11 2.11 0 0 0 2.976 0l7.407 -7.385" />
+  <path d="M18.121 15.293l2.586 -2.586a1 1 0 0 0 0 -1.414l-7.586 -7.586a1 1 0 0 0 -1.414 0l-2.586 2.586a1 1 0 0 0 0 1.414l7.586 7.586a1 1 0 0 0 1.414 0" /></g><text x="340" y="268" font-size="14" font-weight="600" fill="#3c3489">2. Build</text><text x="340" y="286" font-size="12" fill="#3c3489">Maven and npm</text>
+<rect x="460" y="215" width="160" height="84" rx="10" fill="#eeedfe" stroke="#534ab7"/><g transform="translate(528,224)" fill="none" stroke="#534ab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M22 12.54c-1.804 -.345 -2.701 -1.08 -3.523 -2.94c-.487 .696 -1.102 1.568 -.92 2.4c.028 .238 -.32 1 -.557 1h-14c0 5.208 3.164 7 6.196 7c4.124 .022 7.828 -1.376 9.854 -5c1.146 -.101 2.296 -1.505 2.95 -2.46" />
+  <path d="M5 10h3v3h-3l0 -3" />
+  <path d="M8 10h3v3h-3l0 -3" />
+  <path d="M11 10h3v3h-3l0 -3" />
+  <path d="M8 7h3v3h-3l0 -3" />
+  <path d="M11 7h3v3h-3l0 -3" />
+  <path d="M11 4h3v3h-3l0 -3" />
+  <path d="M4.571 18c1.5 0 2.047 -.074 2.958 -.78" />
+  <path d="M10 16l0 .01" /></g><text x="540" y="268" font-size="14" font-weight="600" fill="#3c3489">3. Docker build</text><text x="540" y="286" font-size="12" fill="#3c3489">Tag = commit ID</text>
+<rect x="460" y="315" width="160" height="84" rx="10" fill="#faece7" stroke="#993c1d"/><g transform="translate(528,324)" fill="none" stroke="#993c1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" />
+  <path d="M15 19l2 2l4 -4" /></g><text x="540" y="368" font-size="14" font-weight="600" fill="#712b13">4. Trivy scan</text><text x="540" y="386" font-size="12" fill="#712b13">Image security</text>
+<rect x="260" y="315" width="160" height="84" rx="10" fill="#eeedfe" stroke="#534ab7"/><g transform="translate(328,324)" fill="none" stroke="#534ab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M7 18a4.6 4.4 0 0 1 0 -9a5 4.5 0 0 1 11 2h1a3.5 3.5 0 0 1 0 7h-1" />
+  <path d="M9 15l3 -3l3 3" />
+  <path d="M12 12l0 9" /></g><text x="340" y="368" font-size="14" font-weight="600" fill="#3c3489">5. Push image</text><text x="340" y="386" font-size="12" fill="#3c3489">To Docker Hub</text>
+<rect x="60" y="315" width="160" height="84" rx="10" fill="#eeedfe" stroke="#534ab7"/><g transform="translate(128,324)" fill="none" stroke="#534ab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M4 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M4 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M16 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M6 8l0 8" />
+  <path d="M11 6h5a2 2 0 0 1 2 2v8" />
+  <path d="M14 9l-3 -3l3 -3" /></g><text x="140" y="368" font-size="14" font-weight="600" fill="#3c3489">6. Create PR</text><text x="140" y="386" font-size="12" fill="#3c3489">New image tag</text>
+<rect x="80" y="460" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(128,469)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M15 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+  <path d="M7 8l0 8" />
+  <path d="M7 8a4 4 0 0 0 4 4h4" /></g><text x="140" y="513" font-size="14" font-weight="600" fill="#24292f">GitOps repo</text><text x="140" y="531" font-size="12" fill="#24292f">Review, merge</text>
+<rect x="280" y="460" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(328,469)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M7 16.5l-5 -3l5 -3l5 3v5.5l-5 3l0 -5.5" />
+  <path d="M2 13.5v5.5l5 3" />
+  <path d="M7 16.545l5 -3.03" />
+  <path d="M17 16.5l-5 -3l5 -3l5 3v5.5l-5 3l0 -5.5" />
+  <path d="M12 19l5 3" />
+  <path d="M17 16.5l5 -3" />
+  <path d="M12 13.5v-5.5l-5 -3l5 -3l5 3v5.5" />
+  <path d="M7 5.03v5.455" />
+  <path d="M12 8l5 -3" /></g><text x="340" y="513" font-size="14" font-weight="600" fill="#24292f">Docker Hub</text><text x="340" y="531" font-size="12" fill="#24292f">3 images</text>
+<rect x="80" y="580" width="120" height="84" rx="10" fill="#e1f5ee" stroke="#0f6e56"/><g transform="translate(128,589)" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" />
+  <path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" /></g><text x="140" y="633" font-size="14" font-weight="600" fill="#085041">Argo CD</text><text x="140" y="651" font-size="12" fill="#085041">Auto sync</text>
+<rect x="80" y="700" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(128,709)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+  <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" /></g><text x="140" y="753" font-size="14" font-weight="600" fill="#24292f">Users</text><text x="140" y="771" font-size="12" fill="#24292f">Web browser</text>
+<rect x="80" y="820" width="120" height="84" rx="10" fill="#eeedfe" stroke="#534ab7"/><g transform="translate(128,829)" fill="none" stroke="#534ab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M15 15.5l-11.476 -6.216a1 1 0 0 1 -.524 -.88v-4.054a1.35 1.35 0 0 1 2.03 -1.166l9.97 5.816v10.65a1.35 1.35 0 0 1 -2.03 1.166l-3.474 -2.027a1 1 0 0 1 -.496 -.863v-11.926" />
+  <path d="M15 15.5l5.504 -3.21a1 1 0 0 0 .496 -.864v-3.576a1.35 1.35 0 0 0 -2.03 -1.166l-3.97 2.316" /></g><text x="140" y="873" font-size="14" font-weight="600" fill="#3c3489">Terraform</text><text x="140" y="891" font-size="12" fill="#3c3489">VPC, EKS, nodes</text>
+<rect x="280" y="620" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(328,629)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M3.6 9h16.8" />
+  <path d="M3.6 15h16.8" />
+  <path d="M11.5 3a17 17 0 0 0 0 18" />
+  <path d="M12.5 3a17 17 0 0 1 0 18" /></g><text x="340" y="673" font-size="14" font-weight="600" fill="#24292f">Load balancer</text><text x="340" y="691" font-size="12" fill="#24292f">Public :80</text>
+<rect x="460" y="620" width="120" height="84" rx="10" fill="#e1f5ee" stroke="#0f6e56"/><g transform="translate(508,629)" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M6.306 8.711c-2.602 .723 -4.306 1.926 -4.306 3.289c0 2.21 4.477 4 10 4c.773 0 1.526 -.035 2.248 -.102" />
+  <path d="M17.692 15.289c2.603 -.722 4.308 -1.926 4.308 -3.289c0 -2.21 -4.477 -4 -10 -4c-.773 0 -1.526 .035 -2.25 .102" />
+  <path d="M6.305 15.287c-.676 2.615 -.485 4.693 .695 5.373c1.913 1.105 5.703 -1.877 8.464 -6.66c.387 -.67 .733 -1.339 1.036 -2" />
+  <path d="M17.694 8.716c.677 -2.616 .487 -4.696 -.694 -5.376c-1.913 -1.105 -5.703 1.877 -8.464 6.66c-.387 .67 -.733 1.34 -1.037 2" />
+  <path d="M12 5.424c-1.925 -1.892 -3.82 -2.766 -5 -2.084c-1.913 1.104 -1.226 5.877 1.536 10.66c.386 .67 .793 1.304 1.212 1.896" />
+  <path d="M12 18.574c1.926 1.893 3.821 2.768 5 2.086c1.913 -1.104 1.226 -5.877 -1.536 -10.66c-.375 -.65 -.78 -1.283 -1.212 -1.897" />
+  <path d="M11.5 12.866a1 1 0 1 0 1 -1.732a1 1 0 0 0 -1 1.732" /></g><text x="520" y="673" font-size="14" font-weight="600" fill="#085041">Frontend</text><text x="520" y="691" font-size="12" fill="#085041">React, Nginx</text>
+<rect x="330" y="740" width="120" height="84" rx="10" fill="#e1f5ee" stroke="#0f6e56"/><g transform="translate(378,749)" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6" />
+  <path d="M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0" />
+  <path d="M8 11v-4a4 4 0 1 1 8 0v4" /></g><text x="390" y="793" font-size="14" font-weight="600" fill="#085041">Auth service</text><text x="390" y="811" font-size="12" fill="#085041">Spring :8081</text>
+<rect x="490" y="740" width="120" height="84" rx="10" fill="#e1f5ee" stroke="#0f6e56"/><g transform="translate(538,749)" fill="none" stroke="#0f6e56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8" />
+  <path d="M14 19l2 2l4 -4" />
+  <path d="M9 8h4" />
+  <path d="M9 12h2" /></g><text x="550" y="793" font-size="14" font-weight="600" fill="#085041">Task service</text><text x="550" y="811" font-size="12" fill="#085041">Spring :8082</text>
+<rect x="350" y="965" width="120" height="84" rx="10" fill="#faece7" stroke="#993c1d"/><g transform="translate(398,974)" fill="none" stroke="#993c1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 10.941c2.333 -3.308 .167 -7.823 -1 -8.941c0 3.395 -2.235 5.299 -3.667 6.706c-1.43 1.408 -2.333 3.294 -2.333 5.588c0 3.704 3.134 6.706 7 6.706c3.866 0 7 -3.002 7 -6.706c0 -1.712 -1.232 -4.403 -2.333 -5.588c-2.084 3.353 -3.257 3.353 -4.667 2.235" /></g><text x="410" y="1018" font-size="14" font-weight="600" fill="#712b13">Prometheus</text><text x="410" y="1036" font-size="12" fill="#712b13">Scrapes metrics</text>
+<rect x="490" y="965" width="120" height="84" rx="10" fill="#faece7" stroke="#993c1d"/><g transform="translate(538,974)" fill="none" stroke="#993c1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M4 19l4 -6l4 2l4 -5l4 4l0 5l-16 0" />
+  <path d="M4 12l3 -4l4 2l5 -6l4 4" /></g><text x="550" y="1018" font-size="14" font-weight="600" fill="#712b13">Grafana</text><text x="550" y="1036" font-size="12" fill="#712b13">Dashboards</text>
+<rect x="330" y="850" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(378,859)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g><text x="390" y="903" font-size="14" font-weight="600" fill="#24292f">Auth DB</text><text x="390" y="921" font-size="12" fill="#24292f">Postgres, EBS</text>
+<rect x="490" y="850" width="120" height="84" rx="10" fill="#f6f8fa" stroke="#8c959f"/><g transform="translate(538,859)" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" />
+  <path d="M4 6v6a8 3 0 0 0 16 0v-6" />
+  <path d="M4 12v6a8 3 0 0 0 16 0v-6" /></g><text x="550" y="903" font-size="14" font-weight="600" fill="#24292f">Task DB</text><text x="550" y="921" font-size="12" fill="#24292f">Postgres, EBS</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4NjkyZDIyYi1lYjU4LTRhNjMtYTJkYS1iYTcxMzVhOTI2MzQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaI1gP9OSvgx/bgo0BCQ3i3AAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo3NWIyNDYzZC0zYmQxLTQ0MzgtYmQ3NS1hYjllNzE5MzUyNjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNowjUC1vphWJUVKFnHoV1orAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggxzjUpaOecS2kmUpldWtUYtLirQm7ceYQRIGCOcO/TNKkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJPzlJyYR/JfcX8qW1YDDAUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJBEE6JV+kyIVU8r7wUftvPaD+gTnWEZSXOLpoxT+nqFZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUmKZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjg2OTJkMjJiLWViNTgtNGE2My1hMmRhLWJhNzEzNWE5MjYzNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjNhODJlN2QxLTJlMmEtNDMzZC1iMWZjLTFhYTk0NmE4YmJhNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDHONSlo55xLaSZSmV1a1Ri0uKtCbtx5hBEgYI5w79M0qJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+MIGL8xpY4ATsV07wBhD/qHnfE+X+oF4DivTr1ct+haiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggElaCDFnJRABH6DGO2l/+ahSxWzH2MYNEXH6EwhcWrhB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKV9hy3amybcNm47DOsFgev9CaLuyeEfROxVLFWSmZlXC6yXUNd6ZGEHRBM0rhgT/luXqdusBgY/QkPY6HOo+Ro=</c2pa:manifest></metadata></svg>
